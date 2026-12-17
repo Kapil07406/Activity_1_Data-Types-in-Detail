@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JavaScript Data Types</title>
+</head>
+
+<body>
+
+    <h1>JavaScript Data Types</h1>
+
+    <p id="output"></p>
+
+    <script>
+
+        let name = "Kapil";
+        let age = 35;
+        let isTeacher = true;
+        let city;
+        let salary = null;
+
+        let subjects = ["HTML", "CSS", "JavaScript"];
+
+        let student = {
+            name: "Rahul",
+            age: 15
+        };
+
+        let result = "";
+
+        result += "Name: " + name + " - " + typeof name + "<br>";
+        result += "Age: " + age + " - " + typeof age + "<br>";
+        result += "Teacher: " + isTeacher + " - " + typeof isTeacher + "<br>";
+        result += "City: " + city + " - " + typeof city + "<br>";
+        result += "Salary: " + salary + " - " + typeof salary + "<br>";
+        result += "Subjects: " + subjects + " - " + typeof subjects + "<br>";
+        result += "Student: " + JSON.stringify(student) + " - " + typeof student;
+
+        document.getElementById("output").innerHTML = result;
+
+    </script>
+
+</body>
+
+</html>
